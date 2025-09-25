@@ -153,6 +153,6 @@ Este projeto foi desenvolvido como parte do projeto avaliativo da disciplina de 
 
 ## Autor
 
-[Seu Nome Completo]
-[Nome do Parceiro - se aplicável]
+[Fabio Antimo Modesto Salvatore ]
+[Gabriel Abramovick Bortoliero de Souza]
 
